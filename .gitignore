@@ -31,6 +31,7 @@ examples/*/output/
 
 # Local working directories (not in git)
 LocalLibrary/
+!LocalLibrary/*.zip
 
 # Logs
 *.log
